@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Iqra Khan | Array </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div> 
+    
+    <div class="main-wrapper">
+        <header class="fancy-header">
+            <h1>Array<span>Matrix</span>.js</h1>
+            <p>Interactive Data Visualizer | Chapters 14-16</p>
+        </header>
+
+        <div class="grid-container">
+            <div class="interactive-card" data-tilt data-tilt-glare data-tilt-max="10" onclick="runTask('edu')">
+                <div class="card-icon">📚</div>
+                <h3>Qualifications</h3>
+            </div>
+            <div class="interactive-card" data-tilt data-tilt-glare data-tilt-max="10" onclick="runTask('score')">
+                <div class="card-icon">📈</div>
+                <h3>Performance</h3>
+            </div>
+            <div class="interactive-card accent-card" data-tilt data-tilt-glare data-tilt-max="10" onclick="runTask('color')">
+                <div class="card-icon">🌈</div>
+                <h3>Color Palette</h3>
+            </div>
+            <div class="interactive-card" data-tilt data-tilt-glare data-tilt-max="10" onclick="runTask('city')">
+                <div class="card-icon">🏙️</div>
+                <h3>City Data</h3>
+            </div>
+            <div class="interactive-card accent-card-2" data-tilt data-tilt-glare data-tilt-max="10" onclick="runTask('flow')">
+                <div class="card-icon">🔄</div>
+                <h3>Data Flow</h3>
+            </div>
+        </div>
+
+        <div class="output-console">
+            <div class="console-header">
+                <div class="control-dots"><span></span><span></span><span></span></div>
+                <div class="console-title">_console@Iqra</div>
+            </div>
+            <div id="outputScreen" class="console-body">
+                <span class="prompt">> Initializing ArrayMatrix v1.0...</span><br>
+                <span class="prompt">> Ready for data queries.</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
